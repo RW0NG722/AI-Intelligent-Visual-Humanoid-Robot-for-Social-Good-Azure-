@@ -1,0 +1,100 @@
+2025-11-13 11:14:45,671 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-13 11:14:45,673 [INFO] Created comtypes.gen directory: 'C:\Users\USER\Downloads\Compressed\AI-Intelligent-Visual-Humanoid-Robot-for-Social-Good-Azure-main\venv\Lib\site-packages\comtypes\gen'
+2025-11-13 11:14:45,676 [INFO] Writing __init__.py file: 'C:\Users\USER\Downloads\Compressed\AI-Intelligent-Visual-Humanoid-Robot-for-Social-Good-Azure-main\venv\Lib\site-packages\comtypes\gen\__init__.py'
+2025-11-13 11:14:45,682 [INFO] Using writeable comtypes cache directory: 'C:\Users\USER\Downloads\Compressed\AI-Intelligent-Visual-Humanoid-Robot-for-Social-Good-Azure-main\venv\Lib\site-packages\comtypes\gen'
+2025-11-13 11:14:45,717 [INFO] Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2025-11-13 11:14:45,729 [INFO] # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2025-11-13 11:14:45,949 [INFO] # Generating comtypes.gen.SpeechLib
+2025-11-13 11:14:45,994 [INFO] Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2025-11-13 11:14:45,999 [INFO] # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2025-11-13 11:14:46,043 [INFO] # Generating comtypes.gen.stdole
+2025-11-13 11:14:47,394 [INFO] 初始化STT選擇器，模式: local, 本地模型: medium
+2025-11-13 11:14:47,516 [INFO] 日誌系統初始化完成
+2025-11-13 11:14:47,517 [INFO] 開始啟動應用程序...
+2025-11-13 11:14:47,517 [INFO] 成功導入 Azure Speech API: azure.cognitiveservices.speech
+2025-11-13 11:14:47,518 [INFO] 成功導入 Azure Vision Imageanalysis: azure.ai.vision.imageanalysis
+2025-11-13 11:14:47,518 [INFO] 依賴項檢查完成
+2025-11-13 11:14:47,519 [INFO] 成功檢查配置文件
+2025-11-13 11:14:47,521 [INFO] 已确保必要目录存在
+2025-11-13 11:14:47,526 [INFO] 正在初始化主應用...
+2025-11-13 11:14:47,527 [INFO] 嘗試強制設置 Whisper 為 Azure 模式...
+2025-11-13 11:14:47,530 [INFO] STT模式已從 local 切換到 azure
+2025-11-13 11:14:47,530 [INFO] Whisper 當前狀態: {'mode': 'azure', 'local_model': None, 'azure_model': 'whisper', 'initialized': False}
+2025-11-13 11:14:47,531 [INFO] 強制初始化 Azure 客戶端...
+2025-11-13 11:14:47,531 [INFO] 初始化Azure OpenAI客戶端，端點: your_azure_openai_endpoint_here
+2025-11-13 11:14:48,422 [INFO] Azure OpenAI客戶端初始化成功
+2025-11-13 11:14:48,423 [INFO] Azure 客戶端初始化成功
+2025-11-13 11:14:48,423 [INFO] 應用程序初始化完成
+2025-11-13 11:14:48,424 [INFO] 準備啟動服務器...
+2025-11-13 11:14:48,424 [INFO] 開始運行 PC 服務端，地址: 0.0.0.0:5001
+2025-11-13 11:14:48,488 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.107.243.119:5001
+2025-11-13 11:14:48,495 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-13 11:14:48,496 [INFO]  * Restarting with stat
+2025-11-13 11:15:05,234 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\USER\\Downloads\\Compressed\\AI-Intelligent-Visual-Humanoid-Robot-for-Social-Good-Azure-main\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-13 11:15:05,235 [INFO] Using writeable comtypes cache directory: 'C:\Users\USER\Downloads\Compressed\AI-Intelligent-Visual-Humanoid-Robot-for-Social-Good-Azure-main\venv\Lib\site-packages\comtypes\gen'
+2025-11-13 11:15:05,400 [INFO] 初始化STT選擇器，模式: local, 本地模型: medium
+2025-11-13 11:15:05,459 [INFO] 日誌系統初始化完成
+2025-11-13 11:15:05,463 [INFO] 開始啟動應用程序...
+2025-11-13 11:15:05,463 [INFO] 成功導入 Azure Speech API: azure.cognitiveservices.speech
+2025-11-13 11:15:05,464 [INFO] 成功導入 Azure Vision Imageanalysis: azure.ai.vision.imageanalysis
+2025-11-13 11:15:05,465 [INFO] 依賴項檢查完成
+2025-11-13 11:15:05,466 [INFO] 成功檢查配置文件
+2025-11-13 11:15:05,469 [INFO] 已确保必要目录存在
+2025-11-13 11:15:05,471 [INFO] 正在初始化主應用...
+2025-11-13 11:15:05,472 [INFO] 嘗試強制設置 Whisper 為 Azure 模式...
+2025-11-13 11:15:05,476 [INFO] STT模式已從 local 切換到 azure
+2025-11-13 11:15:05,477 [INFO] Whisper 當前狀態: {'mode': 'azure', 'local_model': None, 'azure_model': 'whisper', 'initialized': False}
+2025-11-13 11:15:05,477 [INFO] 強制初始化 Azure 客戶端...
+2025-11-13 11:15:05,478 [INFO] 初始化Azure OpenAI客戶端，端點: your_azure_openai_endpoint_here
+2025-11-13 11:15:05,885 [INFO] Azure OpenAI客戶端初始化成功
+2025-11-13 11:15:05,886 [INFO] Azure 客戶端初始化成功
+2025-11-13 11:15:05,886 [INFO] 應用程序初始化完成
+2025-11-13 11:15:05,886 [INFO] 準備啟動服務器...
+2025-11-13 11:15:05,886 [INFO] 開始運行 PC 服務端，地址: 0.0.0.0:5001
+2025-11-13 11:15:05,892 [WARNING]  * Debugger is active!
+2025-11-13 11:15:05,895 [INFO]  * Debugger PIN: 789-781-224
+2025-11-13 11:15:52,131 [INFO] 127.0.0.1 - - [13/Nov/2025 11:15:52] "GET / HTTP/1.1" 200 -
+2025-11-13 11:15:52,461 [INFO] 127.0.0.1 - - [13/Nov/2025 11:15:52] "GET /static/js/main.js HTTP/1.1" 200 -
+2025-11-13 11:15:52,469 [INFO] 127.0.0.1 - - [13/Nov/2025 11:15:52] "GET /static/css/styles.css HTTP/1.1" 200 -
+2025-11-13 11:15:53,014 [INFO] 127.0.0.1 - - [13/Nov/2025 11:15:53] "GET /socket.io/?EIO=4&transport=polling&t=PfxDc8m HTTP/1.1" 200 -
+2025-11-13 11:15:53,027 [INFO] 127.0.0.1 - - [13/Nov/2025 11:15:53] "GET /api/settings/whisper HTTP/1.1" 200 -
+2025-11-13 11:15:53,091 [INFO] 新客户端连接: X9aY92HFUaSQ8PJLAAAB
+2025-11-13 11:15:53,092 [INFO] 127.0.0.1 - - [13/Nov/2025 11:15:53] "POST /socket.io/?EIO=4&transport=polling&t=PfxDc9f&sid=LpnZtjGWxtOrjWjNAAAA HTTP/1.1" 200 -
+2025-11-13 11:15:53,100 [INFO] 127.0.0.1 - - [13/Nov/2025 11:15:53] "GET /socket.io/?EIO=4&transport=polling&t=PfxDc9m&sid=LpnZtjGWxtOrjWjNAAAA HTTP/1.1" 200 -
+2025-11-13 11:15:53,251 [INFO] 127.0.0.1 - - [13/Nov/2025 11:15:53] "POST /socket.io/?EIO=4&transport=polling&t=PfxDcAz&sid=LpnZtjGWxtOrjWjNAAAA HTTP/1.1" 200 -
+2025-11-13 11:15:53,252 [INFO] 127.0.0.1 - - [13/Nov/2025 11:15:53] "GET /socket.io/?EIO=4&transport=polling&t=PfxDcA-&sid=LpnZtjGWxtOrjWjNAAAA HTTP/1.1" 200 -
+2025-11-13 11:15:53,279 [INFO] 127.0.0.1 - - [13/Nov/2025 11:15:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-13 11:16:03,678 [INFO] 收到單位數動作參數: ["3","1"]
+2025-11-13 11:16:03,678 [INFO] 執行單位數動作: 3, 重複 1 次
+2025-11-13 11:16:14,954 [INFO] 127.0.0.1 - - [13/Nov/2025 11:16:14] "GET / HTTP/1.1" 200 -
+2025-11-13 11:16:24,757 [ERROR] 執行單位數動作失敗:   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:08 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:09 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:10 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:12 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:13 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:14 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:15 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:16 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:17 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:18 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:19 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:20 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:21 --:--:--     0
+curl: (28) Failed to connect to 192.168.149.1 port 9030 after 21041 ms: Could not connect to server
+
+2025-11-13 11:16:24,757 [INFO] 127.0.0.1 - - [13/Nov/2025 11:16:24] "POST /execute_singledigit_action HTTP/1.1" 200 -
